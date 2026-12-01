@@ -1,18 +1,23 @@
 MESE,ANNO,TIPOLOGIA,TOTALE
-11,2026,di Residenza,256834
-11,2026,CONTESTUALE,102238
-11,2026,di Stato di famiglia,34753
-11,2026,Anagrafico di matrimonio,5431
-11,2026,di Residenza AIRE,4840
-11,2026,di Stato civile,4741
-11,2026,Anagrafico di nascita,4513
-11,2026,di Esistenza in vita,1476
-11,2026,di Stato Libero,774
-11,2026,di Stato di famiglia AIRE,688
-11,2026,di Cittadinanza,497
-11,2026,di Residenza in convivenza,153
+12,2026,di Residenza,22
+12,2026,CONTESTUALE,8
+12,2026,di Stato di famiglia,4
+12,2026,di Stato Libero,1
+12,2026,di Residenza AIRE,1
+11,2026,di Residenza,268368
+11,2026,CONTESTUALE,107082
+11,2026,di Stato di famiglia,36314
+11,2026,Anagrafico di matrimonio,5675
+11,2026,di Residenza AIRE,5109
+11,2026,di Stato civile,4949
+11,2026,Anagrafico di nascita,4755
+11,2026,di Esistenza in vita,1546
+11,2026,di Stato Libero,815
+11,2026,di Stato di famiglia AIRE,721
+11,2026,di Cittadinanza,524
+11,2026,di Residenza in convivenza,161
 11,2026,Anagrafico di unione civile ,23
-11,2026,di Contratto di Convivenza,5
+11,2026,di Contratto di Convivenza,6
 10,2026,di Residenza,284152
 10,2026,CONTESTUALE,110040
 10,2026,di Stato di famiglia,40316
