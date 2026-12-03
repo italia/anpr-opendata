@@ -14,7 +14,7 @@ TOTEM POSTE,di Stato di famiglia AIRE,3,0
 TOTEM POSTE,di Residenza AIRE,2,0
 TOTEM POSTE,storico di Residenza,2,0
 TOTALI,di Residenza,2405,-40
-TOTALI,Anagrafico di nascita,2340,0
+TOTALI,Anagrafico di nascita,2341,-32
 TOTALI,di Stato di famiglia,1953,0
 TOTALI,CONTESTUALE,1369,-16
 TOTALI,di Stato di famiglia con rapporti di parentela,860,0
@@ -28,7 +28,7 @@ TOTALI,di Residenza AIRE,15,0
 TOTALI,di Stato di famiglia AIRE,3,0
 TOTALI,storico di Residenza,2,0
 SPORTELLO POSTE,di Residenza,1190,-40
-SPORTELLO POSTE,Anagrafico di nascita,673,0
+SPORTELLO POSTE,Anagrafico di nascita,674,-26
 SPORTELLO POSTE,di Stato di famiglia,622,0
 SPORTELLO POSTE,di Esistenza in vita,403,0
 SPORTELLO POSTE,CONTESTUALE,352,-16
