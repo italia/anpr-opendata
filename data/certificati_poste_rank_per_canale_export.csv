@@ -13,12 +13,12 @@ TOTEM POSTE,di Stato Libero,105,0
 TOTEM POSTE,di Stato di famiglia AIRE,3,0
 TOTEM POSTE,di Residenza AIRE,2,0
 TOTEM POSTE,storico di Residenza,2,0
-TOTALI,di Residenza,2410,-35
+TOTALI,di Residenza,2411,-34
 TOTALI,Anagrafico di nascita,2342,-31
 TOTALI,di Stato di famiglia,1954,-20
 TOTALI,CONTESTUALE,1370,-15
-TOTALI,di Stato di famiglia con rapporti di parentela,860,0
-TOTALI,di Esistenza in vita,707,0
+TOTALI,di Stato di famiglia con rapporti di parentela,862,-12
+TOTALI,di Esistenza in vita,709,-12
 TOTALI,di Stato di famiglia e di stato civile,663,0
 TOTALI,Anagrafico di matrimonio,480,-7
 TOTALI,di Stato civile,365,0
@@ -27,12 +27,12 @@ TOTALI,di Stato Libero,150,0
 TOTALI,di Residenza AIRE,15,0
 TOTALI,di Stato di famiglia AIRE,3,0
 TOTALI,storico di Residenza,2,0
-SPORTELLO POSTE,di Residenza,1195,-35
+SPORTELLO POSTE,di Residenza,1196,-34
 SPORTELLO POSTE,Anagrafico di nascita,675,-25
 SPORTELLO POSTE,di Stato di famiglia,623,-20
-SPORTELLO POSTE,di Esistenza in vita,403,0
+SPORTELLO POSTE,di Esistenza in vita,405,-12
 SPORTELLO POSTE,CONTESTUALE,353,-15
-SPORTELLO POSTE,di Stato di famiglia con rapporti di parentela,205,0
+SPORTELLO POSTE,di Stato di famiglia con rapporti di parentela,207,-12
 SPORTELLO POSTE,Anagrafico di matrimonio,137,-7
 SPORTELLO POSTE,di Stato civile,95,0
 SPORTELLO POSTE,di Stato di famiglia e di stato civile,84,0
