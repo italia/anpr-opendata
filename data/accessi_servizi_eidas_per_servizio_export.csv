@@ -1,8 +1,8 @@
 MESE,ANNO,SERVIZIO,NUMERO
-12,2026,certificato di nascita,207
-12,2026,pratica in corso,809
-12,2026,scrivania,210
-12,2026,iscrizione anagrafica,534
+12,2026,certificato di nascita,210
+12,2026,pratica in corso,836
+12,2026,scrivania,216
+12,2026,iscrizione anagrafica,554
 11,2026,certificato di nascita,275
 11,2026,scrivania,155
 11,2026,pratica in corso,1249
@@ -41,12 +41,12 @@ MESE,ANNO,SERVIZIO,NUMERO
 3,2026,pratica in corso,878
 2,2026,certificato di nascita,313
 2,2026,scrivania,172
-2,2026,pratica in corso,929
 2,2026,iscrizione anagrafica,586
-1,2026,scrivania,117
-1,2026,certificato di nascita,233
+2,2026,pratica in corso,929
 1,2026,pratica in corso,864
+1,2026,scrivania,117
 1,2026,iscrizione anagrafica,703
+1,2026,certificato di nascita,233
 12,2025,pratica in corso,673
 12,2025,iscrizione anagrafica,469
 12,2025,scrivania,119
